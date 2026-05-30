@@ -9,7 +9,13 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "noUnusedLocals": true
+    "noUnusedLocals": true,
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["components/*"],
+      "@scene/*": ["scene/*"],
+    },
   },
-  "exclude": ["remotion.config.ts"]
+  "exclude": ["remotion.config.ts"],
 }
